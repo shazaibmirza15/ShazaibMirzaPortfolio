@@ -1,0 +1,299 @@
+html {
+    background-color: cornsilk;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h1, nav a, h2, th, h3 {
+    color: goldenrod;
+}
+
+nav ul {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.25rem;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3.75rem;
+    margin: 1rem;
+}
+
+#home section {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+#home img {
+    max-width: 12.5rem;
+}
+
+#home p, form {
+    max-width: 18.75rem;
+    margin-top: 2rem;
+}
+
+#educationImages {
+    max-width: 16rem;
+}
+
+#education section {
+    display: flex;
+    gap: 6.25rem;
+}
+
+#education table {
+    gap: 6.25rem;
+}
+
+#education td, th {
+    padding: 1rem 2.5rem;
+    margin: 2rem;
+    max-width: 10.5rem;
+}
+
+#portfolio {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+#skills article {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0 auto;
+    max-width: 70rem;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+#skills article, #portfolio article, #addEntry article {
+    flex: 1;
+}
+
+#addEntry article {
+    margin-left: 28rem;
+    margin-top: 2rem;
+}
+
+#addEntry form {
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    font-size: 1.5rem;
+}
+
+nav a:hover {
+    color: cornsilk;
+    background-color: goldenrod;
+}
+
+#home main article h2 {
+    margin-left: 4.5rem;
+    font-size: 2rem;
+}
+
+#home figcaption {
+    max-width: 12.5rem;
+}
+
+#home main aside h2 {
+    margin-top: 1rem;
+}
+
+#education th {
+    font-size: 1.5rem;
+}
+
+#education td, #education th {
+    border: 0.1rem solid goldenrod;
+    padding: 0.75rem 1.5rem;
+    max-width: 18rem;
+}
+
+#portfolio p, h3 {
+    max-width: 45rem;
+    margin: 2rem;
+    padding: 1rem;
+}
+
+#portfolio h3 {
+    font-size: 1.5rem;
+}
+
+#portfolio td {
+    vertical-align: top;
+    background-color: rgb(39, 29, 29);
+    color: goldenrod;
+}
+
+#portfolio article a {
+    color: white;
+}
+
+#portfolio article a:hover {
+    color: goldenrod;
+    background-color: white;
+}
+
+#skills h3 {
+    font-size: 2.5rem;
+}
+
+#skills section {
+    flex: 1;
+    padding: 2rem 3rem;
+    background-color: rgb(39, 29, 29);
+    color: goldenrod;
+    gap: 1rem;
+}
+
+#addEntry h2 {
+    font-size: 2rem;
+    color: goldenrod;
+}
+
+#addEntry form {
+    border: 0.15rem solid goldenrod;
+    padding: 2rem;
+    width: 30rem;
+    background-color: rgb(39, 29, 29);
+}
+
+body {
+    font-family:'Playfair Display', serif;
+}
+
+@media (max-width: 48rem) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    main {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    #home section,
+    #education section,
+    #skills article {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        max-width: 100%;
+    }
+
+    #addEntry article {
+        margin: 2rem auto;
+        max-width: 90%;
+    }
+
+    #addEntry form,
+    .blog-form {
+        width: 90%;
+    }
+
+    img {
+        max-width: 90%;
+        height: auto;
+    }
+}
+
+#title.error,
+#content.error {
+    border: 0.15rem solid red;
+    background-color: #ffffff;
+}
+.blog-preview,
+.blog-post {
+    margin-right: 30rem;
+    color: goldenrod;
+    margin-top: 3rem;;
+}
+
+.blog-preview h2 {
+    color: goldenrod;
+}
+.previous-posts {
+    margin-top: 2rem;
+    margin-right: 30rem;
+}
+.blog-post {
+    width: 80%;
+    max-width: 40rem;
+    margin: 2rem auto;
+}
+
+.blog-preview p {
+    border: goldenrod 0.1rem solid;
+}
+
+#addEntry body article h2 {
+    color: rgb(0, 0, 0);
+}
+
+.blog-preview, .blog-post {
+    border: 0.5rem solid goldenrod;
+    background-color: rgb(39, 29, 29);
+    padding: 1rem;
+}
+
+.filterForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    color: goldenrod;
+}
+
+.filterForm label {
+    font-size: 1.25rem;
+}
+
+.filterForm a {
+    color: black;
+}
+
+.filterForm a:hover {
+    color: goldenrod;
+    background-color: black;
+}
